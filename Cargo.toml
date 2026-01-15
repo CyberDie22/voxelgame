@@ -1,0 +1,21 @@
+[package]
+name = "voxelgame"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+nalgebra = { version = "0.34.1" }
+nalgebra-glm = { version = "0.20.0" }
+image = { version = "0.25.8" }
+winit = { version = "0.30.12" }
+log = { version = "0.4.28" }
+log4rs = { version = "1.4.0" }
+glutin = { version = "0.32.3" }
+glutin-winit = { version = "0.5.0" }
+thiserror = { version = "2.0.17" }
+anyhow = { version = "1.0.100" }
+
+[build-dependencies]
+gl_generator = { version = "0.14.0" }
+cfg_aliases = { version = "0.2.1" }
